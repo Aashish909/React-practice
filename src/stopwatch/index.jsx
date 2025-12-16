@@ -46,6 +46,7 @@ const StopWatch = () => {
     const ms = Math.floor((time % 1000) / 10)
       .toString()
       .padStart(2, "0");
+
     const s = Math.floor((time / 1000) % 60)
       .toString()
       .padStart(2, "0");
