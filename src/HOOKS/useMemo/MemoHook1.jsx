@@ -1,5 +1,7 @@
 import React, { useState, useMemo } from "react";
 
+//useMemo is a React hook that memoizes a computed value and recomputes it only when its dependencies change.
+
 const MemoHook1 = () => {
   const [myNum, setMyNum] = useState(0);
   const [show, setShow] = useState(false);
