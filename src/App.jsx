@@ -8,6 +8,7 @@ import UseEffect2 from "./HOOKS/useEffect2";
 import UseReducer from "./HOOKS/useReducer/useReducer";
 import UseRef1 from "./HOOKS/useRef/useRef1";
 import UseRef2 from "./HOOKS/useRef/useRef2";
+import MemoHook1 from "./HOOKS/useMemo/MemoHook1";
 function App() {
   return (
     <div className="app">
@@ -18,7 +19,8 @@ function App() {
       {/* <UseEffect2 /> */}
       {/* <UseReducer />   */}
       {/* <UseRef1 /> */}
-      <UseRef2 />
+      {/* <UseRef2 /> */}
+      <MemoHook1 />
     </div>
   );
 }
